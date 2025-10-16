@@ -1,0 +1,6 @@
+display:inline;
+.child:nth-child()
+display:grid;
+gird-template-columns 
+background-clip:text;
+-webkit-text-stroke: 1px white;

@@ -1,0 +1,51 @@
+*{
+        margin:0;
+        padding:0;
+      box-sizing: border-box;
+      font-family: Arial, Helvetica, sans-serif;
+
+}
+html,body{
+width:100%;
+height:100%;
+background-color:rgba(0, 0, 0, 0.841);
+}
+h2{  
+    font-size: 100px;
+    color: transparent;
+    background-image: url(https://imgs.search.brave.com/53E2sSQ3nvsHYbbBX1J01qUhCR9b167irIoM3C93W8E/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9naWZk/Yi5jb20vaW1hZ2Vz/L2hpZ2gvcmFpbmJv/dy1jb2xvci1jdXJ2/ZXMtbG9vcC0wNWVq/Ync2a2s2YTBxcjY0/LmdpZg.gif);
+    background-size: cover;
+    background-clip:text ;
+    text-align: center;
+-webkit-text-stroke: 1px white;
+padding: 30px;
+
+}
+#parent{
+    height: 400px;
+    width: 100%;
+    background-color: #333;
+    padding: 30px;
+    display: flex;
+    gap: 30px;
+    flex-wrap: nowrap;
+    overflow: auto;
+}
+#parent::-webkit-scrollbar{
+    display: none;
+}
+.child{
+    height: 100%;
+    width: 250px;
+    border-radius: 10px;
+    flex-shrink: 0;
+    
+}
+.child img{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 30px;
+}
+
